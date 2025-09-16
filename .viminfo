@@ -12,7 +12,7 @@
 ~H
 # Command Line History (newest to oldest):
 :wq
-|2,0,1758039851,,"wq"
+|2,0,1758041323,,"wq"
 
 # Search String History (newest to oldest):
 
@@ -25,16 +25,34 @@
 # Registers:
 
 # File marks:
-'0  50  0  ~/.github/ci.yaml
-|4,48,50,0,1758039851,"~/.github/ci.yaml"
+'0  320  0  ~/src/product-catalog/main.go
+|4,48,320,0,1758041323,"~/src/product-catalog/main.go"
+'1  50  0  ~/.github/ci.yaml
+|4,49,50,0,1758039851,"~/.github/ci.yaml"
 
 # Jumplist (newest first):
+-'  320  0  ~/src/product-catalog/main.go
+|4,39,320,0,1758041323,"~/src/product-catalog/main.go"
+-'  1  0  ~/src/product-catalog/main.go
+|4,39,1,0,1758041293,"~/src/product-catalog/main.go"
+-'  50  0  ~/.github/ci.yaml
+|4,39,50,0,1758039851,"~/.github/ci.yaml"
 -'  50  0  ~/.github/ci.yaml
 |4,39,50,0,1758039851,"~/.github/ci.yaml"
 -'  1  0  ~/.github/ci.yaml
 |4,39,1,0,1758039780,"~/.github/ci.yaml"
+-'  1  0  ~/.github/ci.yaml
+|4,39,1,0,1758039780,"~/.github/ci.yaml"
 
 # History of marks within files (newest to oldest):
+
+> ~/src/product-catalog/main.go
+	*	1758041321	0
+	"	320	0
+	^	320	0
+	.	319	0
+	+	318	0
+	+	319	0
 
 > ~/.github/ci.yaml
 	*	1758039850	0
